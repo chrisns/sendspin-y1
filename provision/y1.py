@@ -20,7 +20,7 @@ import argparse, getpass, hashlib, json, os, platform, shutil, subprocess, sys, 
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.environ.get("Y1_CACHE") or os.path.join(os.path.expanduser("~"), ".cache", "sendspin-y1")
-SOLAR_TAG = "20260819-0956"
+SOLAR_TAG = "20261201-0314"
 SOLAR_URL = "https://github.com/thesolarproject/solar/releases/download/%s/rom.zip" % SOLAR_TAG
 SOLAR_SHA256 = "630c158b10ec1da54b3c22f9aca49f3623586ff16166123018fe544338ddd798"   # the release's published digest
 UPDATER_GIT = "https://github.com/y1-community/Innioasis-Updater.git"
