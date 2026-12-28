@@ -18,7 +18,7 @@ spec:
       # nodeSelector: {kubernetes.io/hostname: YOUR-NODE}   # the node whose hostPath holds the recordings
       containers:
       - name: sync
-        image: ghcr.io/chrisns/sendspin-y1-music-sync:main@sha256:5d04f876b424b5c1c551b52289f161695bfdb567443681cb6c10a2023ce90c40
+        image: ghcr.io/chrisns/sendspin-y1-music-sync:main@sha256:4ce961355a7f5b26ba5940b331e55db88a72f25accd6cbb7d42539d9780f40b5
         env:
         - {name: PLAYLIST, value: FREYAS}                       # only used without LIBRARY_PROVIDER
         - {name: LIBRARY_PROVIDER, value: apple_music--XXXXXXXX} # the child's own Apple Music provider instance in MA
